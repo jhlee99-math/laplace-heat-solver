@@ -1,0 +1,5 @@
+/cache/
+/chunkie/
+.DS_Store
+*.asv
+__pycache__/
